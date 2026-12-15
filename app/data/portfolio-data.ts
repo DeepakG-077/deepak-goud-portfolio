@@ -165,11 +165,21 @@ export const forensicArtifacts = {
 
 // Architecture flow tags per project
 export const projectArchitectures: Record<string, string> = {
-  EvidenceChain: "Digital Evidence Upload → Flask Backend → MongoDB Storage → Investigation Dashboard",
-  ViroScan: "File/URL Input → Hash & VirusTotal API → Threat Verdict → Scan History",
-  "Secure Pass Analyzer": "Password Input → Strength Rules → Java Evaluation → Security Tips",
-  Traveloop: "User Login (JWT + bcrypt) → Next.js Frontend → Flask Backend → SQLite Storage",
-};
+    projectType: "ANDROID CYBERSECURITY & CRYPTOGRAPHY UTILITY",
+    title: "Secure Pass Analyzer",
+    image: "/secure-pass-analyzer-preview.png",
+    type: "Native Android Password Entropy & Security Audit App",
+    technology: ["Android (Java/Kotlin)", "Shannon Entropy", "Cryptographic Checks", "Material Dark UI"],
+    description: "Native Android cybersecurity utility that evaluates password resilience in real time using mathematical entropy modeling, brute-force crack-time estimation, and rule-based vulnerability diagnostics—processed locally on-device.",
+    highlights: [
+      "Real-time Shannon entropy bit calculation paired with a dynamic visual strength gauge",
+      "Estimated brute-force and dictionary attack crack-time modeling across hardware tiers",
+      "Automated policy diagnostics checking length, character diversity, and predictable patterns",
+      "Zero-network, zero-storage local execution ensuring entered credentials never leave the device",
+    ],
+    liveLink: "",
+    githubLink: "https://github.com/DeepakG-077/Secure-Pass-Analyzer",
+  };
 
 // Additional projects for Section 03 (Featured projects become 4 core cyber projects)
 export const featuredProjects = [
@@ -394,16 +404,17 @@ export const webDevProjects = [
     githubLink: "https://github.com/DeepakG-077/deepak-goud-portfolio",
   },
   {
+    projectType: "ANDROID WORKFORCE & ATTENDANCE APPLICATION",
     title: "Pradeep-Enterprises-WorkForce-Manager",
     image: "/pradeep-workforce-preview.png",
-    type: "Android Field Workforce & Attendance Management App",
-    technology: ["Android (Java/Kotlin)", "Firebase / SQLite", "Role-Based Auth", "Material UI"],
-    description: "Native Android operations application built for Pradeep Enterprises to digitize field staff attendance, shift scheduling, task assignments, and daily workforce reporting with role-based supervisor and employee access.",
+    type: "Native Android Field Workforce & Operations App",
+    technology: ["Android (Java/Kotlin)", "REST API", "Role-Based Auth", "Material UI"],
+    description: "Native Android mobile application built for Pradeep Enterprises to streamline employee attendance tracking, shift management, role-based Admin/Employee sign-in, and daily field workforce operations.",
     highlights: [
-      "Role-based authentication separating administrator/supervisor controls from field staff portals",
-      "Real-time daily attendance logging, shift tracking, and automated work-hour summaries",
-      "Task allocation and site-level progress updates to replace manual paper registers",
-      "Offline-resilient local caching with structured records for payroll and operational audits",
+      "Dual-role Admin and Employee authentication connected to a cloud workforce API",
+      "Real-time attendance check-in, shift tracking, and automated work-hour logs",
+      "Centralized staff directory and task assignment for on-site operational control",
+      "Mobile-first interface replacing manual attendance registers with digital records",
     ],
     liveLink: "",
     githubLink: "https://github.com/DeepakG-077/Pradeep-Enterprises-WorkForce-Manager",
