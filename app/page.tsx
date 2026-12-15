@@ -452,11 +452,11 @@ export default function Portfolio() {
               <form className="space-y-5">
                 <div>
                   <label className="block text-xs font-mono-xs text-[#8A8D93] mb-1 uppercase tracking-[0.14em]">Your Name</label>
-                  <input type="text" required className="w-full bg-[#050505] border border-[#1a1c1e] rounded px-4 py-3 text-sm focus:border-[#D4A373] outline-none transition-all" placeholder="John Doe" />
+                  <input type="text" required className="w-full bg-[#050505] border border-[#1a1c1e] rounded px-4 py-3 text-sm focus:border-[#D4A373] outline-none transition-all" placeholder="Enter your full name" />
                 </div>
                 <div>
                   <label className="block text-xs font-mono-xs text-[#8A8D93] mb-1 uppercase tracking-[0.14em]">Email</label>
-                  <input type="email" required className="w-full bg-[#050505] border border-[#1a1c1e] rounded px-4 py-3 text-sm focus:border-[#D4A373] outline-none transition-all" placeholder="john@example.com" />
+                  <input type="email" required className="w-full bg-[#050505] border border-[#1a1c1e] rounded px-4 py-3 text-sm focus:border-[#D4A373] outline-none transition-all" placeholder="Enter your email address" />
                 </div>
                 <div>
                   <label className="block text-xs font-mono-xs text-[#8A8D93] mb-1 uppercase tracking-[0.14em]">Message</label>
