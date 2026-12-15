@@ -57,7 +57,7 @@ export default function Portfolio() {
             {/* Left: text + buttons */}
             <div className="space-y-8">
               <h1 className="text-display text-5xl md:text-6xl lg:text-7xl font-bold leading-[1.04] text-[#F3F1ED]">
-                Digital Forensics & Cybersecurity Specialist
+                Digital Forensics & Cybersecurity
               </h1>
 
               <p className="text-lg text-[#8A8D93] leading-relaxed max-w-xl">

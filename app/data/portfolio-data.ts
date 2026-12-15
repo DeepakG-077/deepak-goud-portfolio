@@ -157,7 +157,7 @@ export const forensicArtifacts = {
       "3. Analysis: Malware triage + timeline reconstruction",
       "4. Reporting: Findings + IoC + remediation steps",
       "",
-      "Prepared by: Deepak Goud — Digital Specialist",
+      "Prepared by: Deepak Goud — Digital Forensics & Cybersecurity",
       "Date: 2026-07-15 · Location: Pune, Maharashtra, IN",
     ],
   },
