@@ -147,16 +147,16 @@ export default function Portfolio() {
                   src={tab.image || "/investigate.png"}
                   alt={tab.label}
                   fill
-                  className="object-cover opacity-35 transition-opacity duration-500"
+                  className="object-cover opacity-100 brightness-110 contrast-105 transition-opacity duration-500"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-[#050505] via-[#050505]/70 to-[#050505]/30" />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#050505]/75 via-transparent to-transparent" />
                 <div className="absolute inset-0 opacity-[0.08]" style={{
                   backgroundImage:
                     'linear-gradient(rgba(255,255,255,0.03) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.03) 1px, transparent 1px)',
                   backgroundSize: '24px 24px',
                 }} />
 
-                <div className="absolute bottom-0 left-0 right-0 p-6 z-10 bg-gradient-to-t from-[#050505]/90 to-transparent">
+                <div className="absolute bottom-0 left-0 right-0 p-6 z-10 bg-gradient-to-t from-[#050505]/80 via-[#050505]/30 to-transparent">
                   <div className="flex gap-2 overflow-x-auto pb-4 scrollbar-hide">
                     {data.dfirTabs.map((t) => (
                       <button
