@@ -236,21 +236,6 @@ export const featuredProjects = [
     liveLink: "",
     githubLink: "https://github.com/DeepakG-077/Secure-Pass-Analyzer",
   },
-  {
-    title: "Traveloop",
-    image: "/traveloop-preview.png",
-    type: "Full-Stack Travel Planning Application",
-    technology: ["Next.js", "TypeScript", "Flask", "JWT authentication", "bcrypt", "SQLite"],
-    description: "A secure travel planning application focusing on secure authentication and backend security.",
-    highlights: [
-      "Secure authentication",
-      "Password protection with bcrypt",
-      "Backend integration",
-      "Application security considerations",
-    ],
-    liveLink: "https://traveloop-app.vercel.app",
-    githubLink: "",
-  },
 ];
 
 export const otherProjects = [
