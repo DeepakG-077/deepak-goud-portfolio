@@ -1,0 +1,56 @@
+# Deepak Goud — Digital Forensics & Cybersecurity Portfolio
+
+**Deepak Goud** is a M.Sc. Cyber Security & Forensics student focused on digital investigations, malware analysis, threat detection, and security engineering. Located in Pune, Maharashtra, India. Available for opportunities in digital forensics, DFIR, cybercrime investigation, malware analysis, threat analysis, and application security.
+
+## Education
+- M.Sc. IT — Cyber Security & Forensics, Parul University, Vadodara (2025–2027, Expected), CGPA: 7.29/10
+- BCA — Cyber Security, Tilak Maharashtra University, Pune (Graduated 2025), CGPA: 5.28/10
+
+## Research
+**Topic:** AI-driven Fake News and Social Engineering Detection
+**Highlights:** Research documentation, AI-driven detection concepts, social engineering analysis, IETE Journal of Research formatting, IEEE-style references.
+**Note:** Research in progress — not yet published.
+
+## Featured Projects
+
+### EvidenceChain (M.Sc. Minor Project)
+A digital evidence management and investigation-record tracking platform designed for forensic investigators.
+**Tech:** Flask, MongoDB, Render
+**Capabilities:** Digital evidence management, Investigation record tracking, Evidence documentation, Flask backend, MongoDB database, Live deployment, 33-page technical report, UML diagrams, data dictionaries, test cases.
+**Live:** https://evidencechain.onrender.com/dashboard
+
+### ViroScan (BCA Final-Year Project)
+A web-based malware & threat detection platform that analyzes submitted URLs and uploaded files using threat intelligence.
+**Tech:** Python, Flask, SQLite, VirusTotal API
+**Capabilities:** URL scanner, File scanner, VirusTotal API integration, Scan history dashboard.
+
+## Technical Capabilities
+
+### Digital Forensics
+Evidence handling, Evidence integrity verification, Metadata extraction, Timestamp and GPS analysis, Timeline reconstruction, ExifTool, MD5 hashing.
+
+### Cybersecurity
+Malware analysis, URL analysis, Threat analysis, Security assessment, Vulnerability assessment fundamentals.
+
+### Security Tools
+Kali Linux, VirusTotal, URLScan.io, ExifTool, Nmap, Burp Suite, Metasploit, SQLmap, WPScan.
+
+### Development
+Python, Flask, Java, JavaScript, TypeScript, React, Next.js, SQLite.
+
+### Documentation
+Forensic reports, UML diagrams, Data dictionaries, Test cases.
+
+## Forensic Investigation Methodology
+1. Evidence Collection — Proper handling and documentation of digital evidence to maintain chain of custody.
+2. Integrity Verification — Creating MD5 hashes to verify evidence integrity throughout the investigation.
+3. Metadata Extraction — Extracting metadata from files using ExifTool and other forensic tools.
+4. Timeline Analysis — Reconstructing event timelines using timestamp and GPS data analysis.
+5. Documentation — Creating comprehensive forensic reports with findings and supporting evidence.
+
+## Contact
+**Email:** deepakgoud9844@gmail.com
+**Location:** Pune, Maharashtra, India
+**GitHub:** https://github.com/DeepakG-077
+**LinkedIn:** https://www.linkedin.com/in/deepak-goud-59894838b/
+**Resume:** Downloadable PDF available at /resume.pdf

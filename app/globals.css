@@ -1,0 +1,359 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ── Design tokens (Obsidian Editorial) ────────────────────────── */
+:root {
+  --background: #050505;
+  --foreground: #F3F1ED;
+  --card-bg: #0B0C0E;
+  --accent-amber: #D4A373;
+  --accent-forensic: #34D399;
+  --text-muted: #8A8D93;
+  --border-hairline: rgba(255, 255, 255, 0.08);
+}
+
+/* ── Base ──────────────────────────────────────────────────────── */
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: var(--font-body);
+  overflow-x: hidden;
+}
+
+/* ── Keyframes ─────────────────────────────────────────────────── */
+@keyframes floatSlow {
+  0%, 100% { transform: translate3d(0, 0, 0) scale(1); }
+  50% { transform: translate3d(0, -24px, 0) scale(1.05); }
+}
+
+@keyframes floatSlower {
+  0%, 100% { transform: translate3d(0, 0, 0) scale(1); }
+  50% { transform: translate3d(18px, 18px, 0) scale(1.08); }
+}
+
+@keyframes gradientShift {
+  0%, 100% { transform: translate3d(-6%, -4%, 0) rotate(0deg); }
+  50% { transform: translate3d(6%, 4%, 0) rotate(2deg); }
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(24px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes pulseRing {
+  0%, 100% { opacity: 0.4; transform: scale(1); }
+  50% { opacity: 0.8; transform: scale(1.15); }
+}
+
+.animate-float-slow { animation: floatSlow 16s ease-in-out infinite; }
+.animate-float-slower { animation: floatSlower 22s ease-in-out infinite; }
+.animate-gradient-shift { animation: gradientShift 26s ease-in-out infinite; }
+.animate-pulse-ring { animation: pulseRing 4s ease-in-out infinite; }
+
+.reveal {
+  animation: fadeUp 0.9s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+.reveal-1 { animation-delay: 0.05s; }
+.reveal-2 { animation-delay: 0.15s; }
+.reveal-3 { animation-delay: 0.25s; }
+.reveal-4 { animation-delay: 0.35s; }
+.reveal-5 { animation-delay: 0.45s; }
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-float-slow,
+  .animate-float-slower,
+  .animate-gradient-shift,
+  .reveal { animation: none !important; }
+}
+
+/* ── Utility text styles ──────────────────────────────────────── */
+.font-mono-xs {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.text-display {
+  font-family: var(--font-display);
+  line-height: 1.05;
+}
+
+.font-serif-italic {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: -0.025em;
+}
+
+.text-body {
+  font-family: var(--font-body);
+  line-height: 1.6;
+}
+
+/* ── Hairline divider ─────────────────────────────────────────── */
+.hairline {
+  border-top: 1px solid var(--border-hairline);
+}
+
+/* ── Scroll progress bar ──────────────────────────────────────── */
+.scroll-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 2px;
+  background: var(--accent-amber);
+  transform-origin: 0% 50%;
+  z-index: 9999;
+}
+
+/* ── Glass panel ──────────────────────────────────────────────── */
+.glass-panel {
+  background: rgba(11, 12, 14, 0.6);
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--border-hairline);
+}
+
+/* ── Motion toggle ────────────────────────────────────────────── */
+.motion-toggle {
+  position: fixed;
+  bottom: 32px;
+  right: 32px;
+  z-index: 9999;
+}
+
+.motion-toggle .pill {
+  background: rgba(11, 12, 14, 0.8);
+  border: 1px solid var(--border-hairline);
+  backdrop-filter: blur(8px);
+  color: var(--foreground);
+  padding: 8px 14px;
+  border-radius: 999px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.motion-toggle .pill .dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  display: inline-block;
+  margin-right: 6px;
+}
+
+/* ── Scramble text container ──────────────────────────────────── */
+.scramble {
+  display: inline-block;
+}
+
+/* ── Particle canvas wrapper ──────────────────────────────────── */
+.particle-canvas {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* ── Hero portrait styles ─────────────────────────────────────── */
+.hero-portrait {
+  position: relative;
+  z-index: 2;
+  filter: grayscale(100%) contrast(1.18) brightness(0.96);
+  -webkit-mask-image: linear-gradient(to bottom, black 62%, transparent 100%);
+  mask-image: linear-gradient(to bottom, black 62%, transparent 100%);
+}
+
+.hero-glow {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(
+    circle at 65% 38%,
+    rgba(212, 163, 115, 0.16),
+    transparent 58%
+  );
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* ── Active nav link ──────────────────────────────────────────── */
+.nav-active {
+  color: var(--foreground) !important;
+  position: relative;
+}
+
+.nav-active::after {
+  content: "";
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: var(--accent-amber);
+}
+
+/* ── DFIR Tab Visualizer ──────────────────────────────────────── */
+.dfir-tab-panel {
+  display: none;
+}
+
+.dfir-tab-panel.active {
+  display: block;
+  animation: fadeUp 0.6s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.tab-btn {
+  padding: 6px 12px;
+  border: 1px solid var(--border-hairline);
+  background: transparent;
+  color: var(--text-muted);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  cursor: pointer;
+  border-radius: 0;
+  transition: all 0.2s;
+}
+
+.tab-btn.active {
+  background: var(--accent-amber);
+  color: var(--background);
+  border-color: var(--accent-amber);
+}
+
+.tab-btn:hover:not(.active) {
+  color: var(--foreground);
+  border-color: rgba(212, 163, 115, 0.4);
+}
+
+/* ── Forensic Artifact Drawer ────────────────────────────────── */
+.artifact-drawer {
+  margin-top: 24px;
+  border-top: 1px solid var(--border-hairline);
+  padding-top: 24px;
+  display: none;
+}
+
+.artifact-drawer.open {
+  display: block;
+  animation: fadeUp 0.5s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.artifact-content {
+  background: rgba(11, 12, 14, 0.4);
+  border: 1px solid var(--border-hairline);
+  border-radius: 8px;
+  padding: 16px;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  line-height: 1.6;
+  color: var(--foreground);
+  overflow-x: auto;
+}
+
+.artifact-header {
+  font-size: 9px;
+  color: var(--accent-amber);
+  margin-bottom: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+}
+
+.artifact-line {
+  margin: 4px 0;
+  white-space: pre-wrap;
+}
+
+.artifact-hash {
+  color: #34D399;
+}
+
+.artifact-key {
+  color: #D4A373;
+}
+
+/* ── Project Preview Frame ───────────────────────────────────── */
+.project-preview {
+  aspect-ratio: 16/10;
+  background: #0a0b0e;
+  border: 1px solid var(--border-hairline);
+  border-radius: 12px;
+  position: relative;
+  overflow: hidden;
+}
+
+.project-preview::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 32px;
+  background: rgba(255, 255, 255, 0.05);
+  border-bottom: 1px solid var(--border-hairline);
+  border-radius: 12px 12px 0 0;
+}
+
+.project-preview::after {
+  content: "";
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #ff5f56;
+  box-shadow: 20px 0 #ffbd2e, 40px 0 #27c93f;
+}
+
+/* ── Copy Email Button ───────────────────────────────────────── */
+.copy-btn {
+  padding: 4px 10px;
+  border: 1px solid var(--border-hairline);
+  background: transparent;
+  color: var(--text-muted);
+  font-family: var(--font-mono);
+  font-size: 10px;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: all 0.2s;
+}
+
+.copy-btn:hover {
+  background: var(--accent-amber);
+  color: var(--background);
+  border-color: var(--accent-amber);
+}
+
+.copy-btn.copied {
+  background: #34D399;
+  color: var(--background);
+}
+
+/* ── Skill Categories ────────────────────────────────────────── */
+.skill-category-title {
+  font-family: var(--font-display);
+  font-size: 14px;
+  color: var(--accent-amber);
+  letter-spacing: -0.025em;
+  margin-bottom: 12px;
+}
+
