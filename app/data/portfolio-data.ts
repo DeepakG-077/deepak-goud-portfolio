@@ -165,21 +165,14 @@ export const forensicArtifacts = {
 
 // Architecture flow tags per project
 export const projectArchitectures: Record<string, string> = {
-    projectType: "ANDROID CYBERSECURITY & CRYPTOGRAPHY UTILITY",
-    title: "Secure Pass Analyzer",
-    image: "/secure-pass-analyzer-preview.png",
-    type: "Native Android Password Entropy & Security Audit App",
-    technology: ["Android (Java/Kotlin)", "Shannon Entropy", "Cryptographic Checks", "Material Dark UI"],
-    description: "Native Android cybersecurity utility that evaluates password resilience in real time using mathematical entropy modeling, brute-force crack-time estimation, and rule-based vulnerability diagnostics—processed locally on-device.",
-    highlights: [
-      "Real-time Shannon entropy bit calculation paired with a dynamic visual strength gauge",
-      "Estimated brute-force and dictionary attack crack-time modeling across hardware tiers",
-      "Automated policy diagnostics checking length, character diversity, and predictable patterns",
-      "Zero-network, zero-storage local execution ensuring entered credentials never leave the device",
-    ],
-    liveLink: "",
-    githubLink: "https://github.com/DeepakG-077/Secure-Pass-Analyzer",
-  };
+  "EvidenceChain": "Client -> Flask Auth & Chain-of-Custody API -> SHA-256 Hashing -> MongoDB Vault",
+  "ViroScan": "Artifact Upload -> Static PE/URL Extraction -> Heuristic & Signature Engine -> Threat Score",
+  "Secure Pass Analyzer": "Password Input -> On-Device Shannon Entropy Engine -> Crack-Time & Policy Audit -> Local Result",
+  "Pradeep-Enterprises-WorkForce-Manager": "Android App (Admin/Employee) -> Role-Based Auth API -> Attendance & Shift Sync -> Cloud DB",
+  "Buisness-GST-Bill-Generator": "Invoice Form -> GST CGST/SGST Calculation Engine -> Client Ledger -> PDF/Print Export",
+  "Traveloop": "Next.js App Router -> Destination & Itinerary API -> Interactive UI -> Responsive Deployment",
+  "Personal Portfolio": "Next.js 14 Static Pages -> Tailwind CSS Design System -> DFIR Visualizer -> Vercel CDN",
+};
 
 // Additional projects for Section 03 (Featured projects become 4 core cyber projects)
 export const featuredProjects = [
@@ -230,14 +223,15 @@ export const featuredProjects = [
   {
     title: "Secure Pass Analyzer",
     image: "/secure-pass-analyzer-preview.png",
-    type: "Android Password Entropy & Security Audit App",
+    type: "Native Android Password Entropy & Security Audit App",
+    projectType: "Android Cybersecurity Utility",
     technology: ["Android (Java/Kotlin)", "Shannon Entropy", "Cryptographic Checks", "Material Dark UI"],
-    description: "Native Android cybersecurity utility that evaluates password resilience in real time using mathematical entropy modeling, brute-force crack-time estimation, and rule-based vulnerability diagnostics—processed 100% locally on-device.",
+    description: "Native Android cybersecurity utility that evaluates password resilience in real time using mathematical entropy modeling, brute-force crack-time estimation, and rule-based vulnerability diagnostics—processed locally on-device.",
     highlights: [
       "Real-time Shannon entropy bit calculation paired with a dynamic visual strength gauge",
       "Estimated brute-force and dictionary attack crack-time modeling across hardware tiers",
-      "Automated policy diagnostics checking length, character-set diversity, and predictable patterns",
-      "Zero-network, zero-storage architecture ensuring entered credentials never leave the device",
+      "Automated policy diagnostics checking length, character diversity, and predictable patterns",
+      "Zero-network, zero-storage local execution ensuring entered credentials never leave the device",
     ],
     liveLink: "",
     githubLink: "https://github.com/DeepakG-077/Secure-Pass-Analyzer",
